@@ -1,0 +1,32 @@
+media:
+  input: public/uploads
+  output: /uploads
+content:
+  - name: paginas-nl
+    label: Pagina's (Nederlands)
+    type: collection
+    path: content/nl
+    fields:
+      - { name: title, label: Titel, type: string, required: true }
+      - { name: image, label: Foto, type: image }
+      - { name: boeklink, label: Link om te boeken, type: string }
+      - { name: body, label: Tekst, type: rich-text }
+  - name: paginas-en
+    label: Pages (English)
+    type: collection
+    path: content/en
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: image, label: Photo, type: image }
+      - { name: boeklink, label: Booking link, type: string }
+      - { name: body, label: Text, type: rich-text }
+  - name: prijzen
+    label: Prijzen / Prices
+    type: file
+    path: _data/prijzen.json
+    list: true
+    fields:
+      - { name: naam_nl, label: Naam (NL), type: string }
+      - { name: naam_en, label: Name (EN), type: string }
+      - { name: duur, label: Duur, type: string }
+      - { name: prijs, label: Prijs in euro, type: number }
