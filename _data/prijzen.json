@@ -1,0 +1,26 @@
+[
+  {
+    "naam_nl": "Ontspanningsmassage",
+    "naam_en": "Relaxation massage",
+    "duur": "60 min",
+    "prijs": 65
+  },
+  {
+    "naam_nl": "Behandeling bij klachten",
+    "naam_en": "Treatment for complaints",
+    "duur": "45 min",
+    "prijs": 55
+  },
+  {
+    "naam_nl": "Kennismaking Micro-Yoga",
+    "naam_en": "Micro-Yoga introduction",
+    "duur": "60 min",
+    "prijs": 50
+  },
+  {
+    "naam_nl": "Workshop zelfmassage",
+    "naam_en": "Self-massage workshop",
+    "duur": "2 uur",
+    "prijs": 35
+  }
+]
